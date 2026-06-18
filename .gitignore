@@ -1,0 +1,25 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# 大体量数据，运行时不需要
+reference_reports/
+datasource_raw.json
+
+# 运行时生成，不持久化
+charts/
+history/
+研报.docx
+report.md
+
+# 日志
+*.log
+*.out
+*.err
+
+# Streamlit 本地 secrets（云端在 Web UI 配置）
+.streamlit/secrets.toml
+
+# IDE
+.claude/
